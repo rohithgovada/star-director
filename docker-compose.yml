@@ -1,0 +1,45 @@
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: star-director-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:-change_me_root_password}
+      MYSQL_DATABASE: ${DB_NAME:-star_director}
+      MYSQL_USER: ${DB_USER:-stardirector}
+      MYSQL_PASSWORD: ${DB_PASSWORD:-change_me_db_password}
+    ports:
+      - "3306:3306"
+    volumes:
+      - star_director_mysql_data:/var/lib/mysql
+      - ./db/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "root", "-p${DB_ROOT_PASSWORD:-change_me_root_password}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  app:
+    build: .
+    container_name: star-director-app
+    restart: unless-stopped
+    depends_on:
+      mysql:
+        condition: service_healthy
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      JWT_SECRET: ${JWT_SECRET:-replace_with_long_random_secret_before_prod}
+      DB_HOST: mysql
+      DB_PORT: 3306
+      DB_USER: ${DB_USER:-stardirector}
+      DB_PASSWORD: ${DB_PASSWORD:-change_me_db_password}
+      DB_NAME: ${DB_NAME:-star_director}
+      AI_PROVIDER: ${AI_PROVIDER:-builtin}
+      AI_API_KEY: ${AI_API_KEY:-}
+      AI_MODEL: ${AI_MODEL:-gemini-2.0-flash}
+    ports:
+      - "3000:3000"
+
+volumes:
+  star_director_mysql_data:

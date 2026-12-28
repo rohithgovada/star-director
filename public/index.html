@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STAR DIRECTOR — Your Vision. Your Story. Your Cinema.</title>
+  <meta name="description" content="India's Complete Film & Entertainment Career Guidance and Creative Development Platform covering South Indian Cinema, North Indian Cinema, Hollywood and World Cinema." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,500;1,500;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+</head>
+<body>
+  <!-- ======================== NAVBAR ======================== -->
+  <header class="navbar" role="banner">
+    <div class="brand" data-nav="home" role="button" tabindex="0" aria-label="Star Director Home">
+      <div class="brand-mark" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+          <path d="M12 2L14.8 8.3L21.5 9.1L16.5 13.7L17.9 20.4L12 17L6.1 20.4L7.5 13.7L2.5 9.1L9.2 8.3L12 2Z" fill="url(#starGold)" />
+          <circle cx="12" cy="11.6" r="2.2" fill="#080c17" />
+          <defs>
+            <linearGradient id="starGold" x1="2" y1="2" x2="22" y2="21" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#f7df87" />
+              <stop offset="0.5" stop-color="#d4af37" />
+              <stop offset="1" stop-color="#9b7019" />
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+      <div class="brand-text">
+        <span class="brand-name">STAR DIRECTOR</span>
+        <span class="brand-sub">Indian &amp; Global Cinema</span>
+      </div>
+    </div>
+
+    <ul class="nav-links" role="navigation" aria-label="Primary Navigation">
+      <li><button class="nav-link active" data-nav="home">Home</button></li>
+      <li class="nav-dropdown">
+        <button class="nav-dropdown-trigger" type="button">Cinema ▾</button>
+        <div class="nav-dropdown-menu">
+          <button class="nav-dropdown-item" data-nav="industries">
+            <strong>Explore Cinema Industries</strong>
+            <span>South, North &amp; International guides</span>
+          </button>
+          <button class="nav-dropdown-item" data-nav="creative-modes">
+            <strong>North &amp; South Creative Studio</strong>
+            <span>Regional styles &amp; cross-industry blends</span>
+          </button>
+          <button class="nav-dropdown-item" data-nav="hollywood">
+            <strong>Hollywood Inspiration Studio</strong>
+            <span>World-building, VFX &amp; fusion craft</span>
+          </button>
+        </div>
+      </li>
+      <li><button class="nav-link" data-nav="studio">AI Studio</button></li>
+      <li class="nav-dropdown">
+        <button class="nav-dropdown-trigger" type="button">Careers ▾</button>
+        <div class="nav-dropdown-menu">
+          <button class="nav-dropdown-item" data-nav="roadmap">
+            <strong>Industry Entry Roadmaps</strong>
+            <span>Telugu, Tamil, Malayalam, Kannada, Hindi</span>
+          </button>
+          <button class="nav-dropdown-item" data-nav="departments">
+            <strong>17 Film Departments</strong>
+            <span>Director, Actor, DOP, Writer &amp; Crew</span>
+          </button>
+          <button class="nav-dropdown-item" data-nav="reality">
+            <strong>Reality Shows &amp; Bigg Boss</strong>
+            <span>Official process &amp; preparation guide</span>
+          </button>
+          <button class="nav-dropdown-item" data-nav="anchoring">
+            <strong>Anchoring &amp; Hosting</strong>
+            <span>TV, Stage, RJ &amp; Script AI tools</span>
+          </button>
+          <button class="nav-dropdown-item" data-nav="portfolio">
+            <strong>Audition &amp; Portfolio Builder</strong>
+            <span>Reels, templates &amp; checklists</span>
+          </button>
+        </div>
+      </li>
+      <li><button class="nav-link" data-nav="education">Learn</button></li>
+      <li><button class="nav-link" data-nav="workspace">Workspace</button></li>
+      <li><button class="nav-link" data-nav="safety">Safety</button></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button class="icon-btn" id="openSearchBtn" type="button" aria-label="Search platform">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <span class="btn-label">Search</span>
+      </button>
+      <button class="btn btn-gold btn-sm" id="authActionBtn" type="button">Sign In</button>
+      <button class="menu-toggle" id="mobileMenuBtn" type="button" aria-label="Open menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- ======================== MOBILE DRAWER ======================== -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-panel">
+      <div class="mobile-drawer-header">
+        <span class="brand-name" style="font-size:1rem;">STAR DIRECTOR</span>
+        <button class="close-x" id="closeDrawerBtn" type="button" aria-label="Close menu">&times;</button>
+      </div>
+      <div class="mobile-nav-group">Explore</div>
+      <button class="mobile-nav-btn active" data-nav="home">Home</button>
+      <button class="mobile-nav-btn" data-nav="industries">Explore Cinema Industries</button>
+      <button class="mobile-nav-btn" data-nav="creative-modes">North &amp; South Creative Studio</button>
+      <button class="mobile-nav-btn" data-nav="hollywood">Hollywood Inspiration Studio</button>
+      <button class="mobile-nav-btn" data-nav="studio">AI Creative Studio &amp; Flavour Generator</button>
+      <div class="mobile-nav-group">Careers &amp; Craft</div>
+      <button class="mobile-nav-btn" data-nav="roadmap">How to Enter the Indian Film Industry</button>
+      <button class="mobile-nav-btn" data-nav="departments">17 Film Departments &amp; Roles</button>
+      <button class="mobile-nav-btn" data-nav="reality">Reality Shows &amp; Bigg Boss Guide</button>
+      <button class="mobile-nav-btn" data-nav="anchoring">Become an Anchor or Host</button>
+      <button class="mobile-nav-btn" data-nav="portfolio">Audition &amp; Portfolio Builder</button>
+      <button class="mobile-nav-btn" data-nav="education">Filmmaking Education (17 Lessons)</button>
+      <div class="mobile-nav-group">Personal</div>
+      <button class="mobile-nav-btn" data-nav="workspace">My Movie Workspace</button>
+      <button class="mobile-nav-btn" data-nav="assistant">AI Career Assistant</button>
+      <button class="mobile-nav-btn" data-nav="safety">Authenticity &amp; Safety</button>
+    </div>
+  </div>
+
+  <!-- ======================== MAIN VIEWS ======================== -->
+  <main>
+    <!-- 1. HOME -->
+    <section id="view-home" class="view-section active">
+      <div class="hero">
+        <div class="hero-film-strip" aria-hidden="true"></div>
+        <div class="hero-content">
+          <span class="eyebrow">★ India's Complete Cinema &amp; Career Platform</span>
+          <h1 class="hero-title">STAR <span class="gold-shine">DIRECTOR</span></h1>
+          <p class="hero-tagline">Your Vision. Your Story. Your Cinema.</p>
+          <p class="hero-sub">
+            From Telugu, Tamil, Malayalam, Kannada and Hindi cinema to Punjabi, Marathi, Bengali and Hollywood filmmaking — craft original stories, master professional skills and navigate your entertainment career safely.
+          </p>
+          <div class="hero-cta">
+            <button class="btn btn-gold" data-nav="studio">Launch AI Creative Studio →</button>
+            <button class="btn btn-outline" data-nav="industries">Explore Cinema Industries</button>
+            <button class="btn btn-ghost" data-nav="roadmap">Industry Entry Roadmap</button>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <div class="stat-value">14</div>
+              <div class="stat-label">Indian &amp; Global Industries</div>
+            </div>
+            <div>
+              <div class="stat-value">10</div>
+              <div class="stat-label">AI Creative Generators</div>
+            </div>
+            <div>
+              <div class="stat-value">17</div>
+              <div class="stat-label">Departments &amp; Lessons</div>
+            </div>
+            <div>
+              <div class="stat-value">9</div>
+              <div class="stat-label">Languages Supported</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="cinema-crest">
+            <svg viewBox="0 0 400 400" fill="none">
+              <defs>
+                <linearGradient id="crestGold" x1="0" y1="0" x2="400" y2="400">
+                  <stop stop-color="#f7e292" />
+                  <stop offset="0.48" stop-color="#d4af37" />
+                  <stop offset="1" stop-color="#8b6516" />
+                </linearGradient>
+                <radialGradient id="lensCore" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="rgba(244,217,123,0.42)" />
+                  <stop offset="55%" stop-color="rgba(16,32,68,0.85)" />
+                  <stop offset="100%" stop-color="rgba(5,7,14,0.98)" />
+                </radialGradient>
+              </defs>
+              <!-- Outer aperture tick ring -->
+              <circle cx="200" cy="200" r="184" stroke="url(#crestGold)" stroke-width="1.2" stroke-opacity="0.4" stroke-dasharray="4 10" />
+              <g class="crest-spin">
+                <circle cx="200" cy="200" r="160" stroke="url(#crestGold)" stroke-width="2" stroke-opacity="0.65" />
+                <circle cx="200" cy="40" r="6" fill="#f5d87d" />
+                <circle cx="360" cy="200" r="5" fill="#d4af37" />
+                <circle cx="200" cy="360" r="6" fill="#f5d87d" />
+                <circle cx="40" cy="200" r="5" fill="#d4af37" />
+                <!-- Film sprocket dots -->
+                <rect x="192" y="54" width="16" height="10" rx="2" fill="rgba(212,175,55,0.45)" />
+                <rect x="192" y="336" width="16" height="10" rx="2" fill="rgba(212,175,55,0.45)" />
+                <rect x="54" y="192" width="10" height="16" rx="2" fill="rgba(212,175,55,0.45)" />
+                <rect x="336" y="192" width="10" height="16" rx="2" fill="rgba(212,175,55,0.45)" />
+              </g>
+              <!-- Lens blades -->
+              <g class="crest-spin-reverse">
+                <circle cx="200" cy="200" r="126" stroke="url(#crestGold)" stroke-width="1.6" stroke-opacity="0.55" />
+                <path d="M200 74 L268 158 L200 132 Z" fill="rgba(212,175,55,0.12)" stroke="rgba(244,217,123,0.4)" />
+                <path d="M326 200 L242 268 L268 200 Z" fill="rgba(212,175,55,0.12)" stroke="rgba(244,217,123,0.4)" />
+                <path d="M200 326 L132 242 L200 268 Z" fill="rgba(212,175,55,0.12)" stroke="rgba(244,217,123,0.4)" />
+                <path d="M74 200 L158 132 L132 200 Z" fill="rgba(212,175,55,0.12)" stroke="rgba(244,217,123,0.4)" />
+              </g>
+              <!-- Inner core lens -->
+              <circle cx="200" cy="200" r="88" fill="url(#lensCore)" stroke="url(#crestGold)" stroke-width="2.4" />
+              <circle cx="200" cy="200" r="62" stroke="rgba(255,255,255,0.14)" stroke-width="1" />
+              <!-- Golden Star Emblem -->
+              <path d="M200 144 L215.5 182.5 L256 186 L225 212.5 L234.5 252 L200 230.5 L165.5 252 L175 212.5 L144 186 L184.5 182.5 Z" fill="url(#crestGold)" />
+              <circle cx="200" cy="200" r="12" fill="#080c17" />
+              <circle cx="200" cy="200" r="4.5" fill="#f7e292" />
+              <!-- Anamorphic golden flare line -->
+              <line x1="20" y1="200" x2="380" y2="200" stroke="url(#crestGold)" stroke-width="1" stroke-opacity="0.35" />
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Regional Cinema Banners -->
+      <div class="grid-3">
+        <div class="cinema-banner banner-south" data-nav="industries" data-filter-group="south">
+          <svg class="cinema-banner-svg" viewBox="0 0 180 130" fill="none">
+            <path d="M20 120V60L45 45L70 60V120M70 120V40L90 22L110 40V120M110 120V60L135 45L160 60V120" stroke="#f5d87d" stroke-width="2" />
+            <circle cx="90" cy="52" r="12" stroke="#d4af37" stroke-width="1.6" />
+          </svg>
+          <div class="cinema-banner-body">
+            <span class="pill pill-gold">South Indian Cinema</span>
+            <h3>Tollywood • Kollywood • Mollywood • Sandalwood</h3>
+            <p>Explore Telugu, Tamil, Malayalam &amp; Kannada traditions, craft, music and careers.</p>
+          </div>
+        </div>
+
+        <div class="cinema-banner banner-north" data-nav="industries" data-filter-group="north">
+          <svg class="cinema-banner-svg" viewBox="0 0 180 130" fill="none">
+            <path d="M25 115Q90 15 155 115" stroke="#f5d87d" stroke-width="2" />
+            <path d="M45 115Q90 38 135 115" stroke="#d4af37" stroke-width="1.4" />
+            <circle cx="90" cy="36" r="10" stroke="#f5d87d" stroke-width="1.6" />
+            <path d="M90 46V92M72 68H108" stroke="#d4af37" stroke-width="1.4" />
+          </svg>
+          <div class="cinema-banner-body">
+            <span class="pill pill-gold">North Indian Cinema</span>
+            <h3>Bollywood • Punjabi • Marathi • Bengali</h3>
+            <p>Master pan-Indian commercial drama, music, heartland realism &amp; regional cinema.</p>
+          </div>
+        </div>
+
+        <div class="cinema-banner banner-global" data-nav="hollywood">
+          <svg class="cinema-banner-svg" viewBox="0 0 180 130" fill="none">
+            <circle cx="95" cy="65" r="46" stroke="#f5d87d" stroke-width="1.6" />
+            <ellipse cx="95" cy="65" rx="46" ry="18" stroke="#d4af37" stroke-width="1.4" />
+            <ellipse cx="95" cy="65" rx="22" ry="46" stroke="#d4af37" stroke-width="1.2" />
+            <line x1="20" y1="65" x2="170" y2="65" stroke="#f5d87d" stroke-opacity="0.4" />
+          </svg>
+          <div class="cinema-banner-body">
+            <span class="pill pill-gold">Global &amp; Hollywood</span>
+            <h3>Hollywood • British • Korean • Japanese</h3>
+            <p>Fuse world-building, 3-act precision and VFX scale with Indian emotional storytelling.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Platform Highlights -->
+      <h2 class="sub-heading">★ Complete Filmmaking &amp; Career Suite</h2>
+      <div class="grid-4">
+        <div class="card card-clickable" data-nav="studio">
+          <span class="pill pill-gold">AI Powered</span>
+          <h3 class="card-title">Cinema Flavour &amp; Creative Studio</h3>
+          <p class="card-text">Generate original stories, titles, dialogues, screenplays, climaxes, characters, scenes and blends in 9 languages.</p>
+        </div>
+        <div class="card card-clickable" data-nav="reality">
+          <span class="pill pill-gold">TV &amp; Reality</span>
+          <h3 class="card-title">Bigg Boss &amp; Reality Guide</h3>
+          <p class="card-text">Practical preparation for Bigg Boss-style shows, singing, dancing, acting, comedy and digital reality formats.</p>
+        </div>
+        <div class="card card-clickable" data-nav="anchoring">
+          <span class="pill pill-gold">Hosting</span>
+          <h3 class="card-title">Anchoring &amp; Hosting Hub</h3>
+          <p class="card-text">Roadmaps for TV anchors, RJs, stage hosts and YouTube presenters plus AI anchoring script &amp; question tools.</p>
+        </div>
+        <div class="card card-clickable" data-nav="workspace">
+          <span class="pill pill-gold">MySQL Workspace</span>
+          <h3 class="card-title">My Movie Workspace</h3>
+          <p class="card-text">Save projects, scripts, character profiles, dialogues, portfolios and export to Markdown or JSON anytime.</p>
+        </div>
+      </div>
+
+      <div class="safety-banner mt-3">
+        <div style="font-size:1.35rem;line-height:1;">🛡️</div>
+        <div>
+          <strong>Authenticity &amp; Aspiring Artist Safety Promise</strong>
+          <p>Star Director generates 100% original creative concepts and verified general career guidance. We never invent casting calls or promise guaranteed entry. Always beware of fake agencies demanding upfront "registration fees". <button class="btn btn-sm btn-outline" style="margin-left:0.5rem;" data-nav="safety">Read Safety Guide</button></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. EXPLORE CINEMA INDUSTRIES -->
+    <section id="view-industries" class="view-section">
+      <div class="section-header">
+        <span class="eyebrow">01 • Cinema Knowledge Atlas</span>
+        <h2 class="section-title">Explore <span class="gold">Cinema Industries</span></h2>
+        <p class="section-desc">Select any South Indian, North Indian or International film industry to inspect its history, genres, filmmaking craft, screenplay style, music, cinematography, production pipeline and career pathways.</p>
+      </div>
+      <div class="tabs" id="industryGroupTabs">
+        <button class="tab-btn active" data-group="all">All Industries (14)</button>
+        <button class="tab-btn" data-group="south">South Indian Cinema</button>
+        <button class="tab-btn" data-group="north">North Indian Cinema</button>
+        <button class="tab-btn" data-group="international">International Cinema</button>
+      </div>
+      <div class="grid-3" id="industryGrid"></div>
+      <div id="industryDetailContainer"></div>
+    </section>
+
+    <!-- 3. NORTH & SOUTH INDIAN CINEMA CREATIVE STUDIO -->
+    <section id="view-creative-modes" class="view-section">
+      <div class="section-header">
+        <span class="eyebrow">03 • Regional Creative Inspiration</span>
+        <h2 class="section-title">North &amp; South Indian <span class="gold">Creative Studio</span></h2>
+        <p class="section-desc">Switch between South Indian Cinema Mode and North Indian Cinema Mode — or fuse traditions across two industries to forge a bold, original Indian movie concept.</p>
+      </div>
+      <div class="grid-2">
+        <div class="card card-gold">
+          <span class="pill pill-gold">South Indian Cinema Mode</span>
+          <h3 class="card-title">Emotional Grandeur, Realism &amp; Folklore</h3>
+          <div class="mt-2" id="southModeCards"></div>
+        </div>
+        <div class="card card-gold">
+          <span class="pill pill-gold">North Indian Cinema Mode</span>
+          <h3 class="card-title">Musical Drama, Crime, Family &amp; Indie Voices</h3>
+          <div class="mt-2" id="northModeCards"></div>
+        </div>
+      </div>
+
+      <div class="detail-panel mt-3">
+        <span class="pill pill-gold">Cross-Industry Concept Blender</span>
+        <h3 class="sub-heading" style="margin:0.6rem 0 0.4rem;">Combine Two Indian Cinema Influences</h3>
+        <p class="muted mb-2">Example: Telugu family drama × Malayalam realistic narrative, or Hindi crime thriller × Tamil investigative structure.</p>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="blendPrimary">Primary Industry</label>
+            <select class="form-select" id="blendPrimary"></select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="blendSecondary">Secondary Influence</label>
+            <select class="form-select" id="blendSecondary"></select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="blendFlavour">Story Flavour</label>
+            <select class="form-select" id="blendFlavour"></select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="blendLanguage">Output Language</label>
+            <select class="form-select" id="blendLanguage"></select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="blendBrief">Your Original Spark (optional)</label>
+          <textarea class="form-textarea" id="blendBrief" placeholder="e.g., Two brothers running a night ferry station uncover a secret debt tied to a local festival..."></textarea>
+        </div>
+        <div class="flex-wrap">
+          <button class="btn btn-gold" id="runBlendBtn" type="button">✨ Generate Original Blended Concept</button>
+          <button class="btn btn-outline" id="presetTeluguMalBtn" type="button">Try: Telugu × Malayalam</button>
+          <button class="btn btn-outline" id="presetHindiTamilBtn" type="button">Try: Hindi × Tamil</button>
+        </div>
+        <div class="output-box mt-2" id="blendOutput">Choose two industries above and click generate to craft your original cross-industry concept.</div>
+        <div class="flex-wrap mt-1" id="blendActions" style="display:none;">
+          <button class="btn btn-sm btn-ghost" id="copyBlendBtn" type="button">Copy</button>
+          <button class="btn btn-sm btn-gold" id="saveBlendBtn" type="button">Save to Workspace</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. HOLLYWOOD INSPIRATION STUDIO -->
+    <section id="view-hollywood" class="view-section">
+      <div class="section-header">
+        <span class="eyebrow">04 • Global Storytelling Mastery</span>
+        <h2 class="section-title">Hollywood Filmmaking <span class="gold">Inspiration Studio</span></h2>
+        <p class="section-desc">Explore high-concept genres, international filmmaking structures and fuse Hollywood world-building techniques with timeless Indian emotional storytelling.</p>
+      </div>
+
+      <h3 class="sub-heading">Creative Genre Pillars</h3>
+      <div class="flex-wrap mb-2" id="hollywoodGenreTags"></div>
+
+      <h3 class="sub-heading">10 Essential International Filmmaking Concepts</h3>
+      <div class="grid-2" id="hollywoodConceptsGrid"></div>
+
+      <div class="detail-panel mt-3">
+        <span class="pill pill-gold">Indian Heart × Hollywood Craft Fusion</span>
+        <h3 class="sub-heading" style="margin:0.6rem 0 0.4rem;">Generate an Original Indo-Global Concept</h3>
+        <p class="muted mb-2">Example: An Indian science-fiction drama with deep family emotions, Hollywood world-building rules and 100% original characters.</p>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="hwIndianBase">Indian Emotional Base</label>
+            <select class="form-select" id="hwIndianBase"></select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="hwGlobalGenre">Global / Sci-Fi Genre</label>
+            <select class="form-select" id="hwGlobalGenre"></select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="hwIdeaPrompt">World &amp; Emotional Core</label>
+          <textarea class="form-textarea" id="hwIdeaPrompt" placeholder="e.g., A coastal Indian fishing family discovers an atmospheric beacon predicting storms three days early..."></textarea>
+        </div>
+        <button class="btn btn-gold" id="generateHwFusionBtn" type="button">🌍 Generate Indo-Global Fusion Concept</button>
+        <div class="output-box mt-2" id="hwFusionOutput">Craft an original high-concept story fusing Indian family depth with global cinematic scale.</div>
+        <div class="flex-wrap mt-1" id="hwFusionActions" style="display:none;">
+          <button class="btn btn-sm btn-ghost" id="copyHwBtn" type="button">Copy</button>
+          <button class="btn btn-sm btn-gold" id="saveHwBtn" type="button">Save to Workspace</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. AI CREATIVE STUDIO & CINEMA FLAVOUR GENERATOR -->
+    <section id="view-studio" class="view-section">
+      <div class="section-header">
+        <span class="eyebrow">02 &amp; 05 • Intelligent Creative Engine</span>
+        <h2 class="section-title">AI Creative Studio &amp; <span class="gold">Flavour Generator</span></h2>
+        <p class="section-desc">Create 100% original movie ideas, titles, climaxes, dialogues, screenplays, characters, plot twists, scenes, concepts and regional story blends customized to your language and budget scale.</p>
+      </div>
+
+      <div class="tabs" id="studioToolTabs">
+        <button class="tab-btn active" data-tool="story_idea">Story Idea</button>
+        <button class="tab-btn" data-tool="flavour_blend">Cinema Flavour</button>
+        <button class="tab-btn" data-tool="movie_title">Movie Titles</button>
+        <button class="tab-btn" data-tool="climax">Climax</button>
+        <button class="tab-btn" data-tool="dialogue">Dialogue Writer</button>
+        <button class="tab-btn" data-tool="screenplay">Screenplay</button>
+        <button class="tab-btn" data-tool="character">Character Creator</button>
+        <button class="tab-btn" data-tool="plot_twist">Plot Twists</button>
+        <button class="tab-btn" data-tool="scene">Scene Generator</button>
+        <button class="tab-btn" data-tool="concept">Concept Pitch</button>
+      </div>
+
+      <div class="studio-layout">
+        <form class="panel" id="studioForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="studioIndustry">Cinema Industry</label>
+              <select class="form-select" id="studioIndustry"></select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="studioLanguage">Language</label>
+              <select class="form-select" id="studioLanguage"></select>
+            </div>
+          </div>
+
+          <div class="form-group" id="studioSecondaryWrap" style="display:none;">
+            <label class="form-label" for="studioSecondary">Blend With Industry</label>
+            <select class="form-select" id="studioSecondary"></select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="studioFlavour">Genre / Story Flavour</label>
+            <select class="form-select" id="studioFlavour"></select>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="studioScale">Budget Scale</label>
+              <select class="form-select" id="studioScale"></select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="studioMovieType">Movie Type</label>
+              <select class="form-select" id="studioMovieType">
+                <option value="Original Theatrical Feature">Theatrical Feature</option>
+                <option value="OTT Original Movie">OTT Original</option>
+                <option value="Short Film / Festival">Short / Festival</option>
+                <option value="Web Series Pilot">Web Series Pilot</option>
+                <option value="Pan-India Event Film">Pan-India Event</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="studioAudience">Target Audience</label>
+            <input class="form-input" id="studioAudience" type="text" value="Universal family & youth theatrical audience" placeholder="e.g., Youth thriller fans, global festival audience" />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="studioDescription">Project Description / Idea Spark</label>
+            <textarea class="form-textarea" id="studioDescription" rows="4" placeholder="Describe your mood, theme, character, setting or emotional conflict..."></textarea>
+          </div>
+
+          <button class="btn btn-gold" style="width:100%;" id="studioGenerateBtn" type="submit">★ Generate Original Content</button>
+          <p class="muted mt-1" id="studioProviderNote">Secure backend AI engine ready. Originality guaranteed — never copies existing films.</p>
+        </form>
+
+        <div class="panel">
+          <div class="toolbar">
+            <div>
+              <span class="pill pill-gold" id="studioCurrentLabel">Story Idea Generator</span>
+              <span class="muted" id="studioMetaLabel" style="margin-left:0.5rem;">Ready to create</span>
+            </div>
+            <div class="toolbar-group">
+              <button class="btn btn-sm btn-ghost" id="studioCopyBtn" type="button">Copy</button>
+              <button class="btn btn-sm btn-ghost" id="studioEditToggleBtn" type="button">Edit</button>
+              <button class="btn btn-sm btn-outline" id="studioRegenerateBtn" type="button">Regenerate</button>
+              <button class="btn btn-sm btn-gold" id="studioSaveBtn" type="button">Save to Workspace</button>
+            </div>
+          </div>
+          <div class="output-box" id="studioOutputView">
+            Select your cinema industry, language, story flavour and project description on the left — then click <strong>Generate Original Content</strong>. You can copy, edit, regenerate and save every draft to your personal Movie Workspace.
+          </div>
+          <textarea class="output-editor" id="studioOutputEdit" style="display:none;" aria-label="Edit generated creative content"></textarea>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. INDIAN FILM INDUSTRY ENTRY ROADMAP -->
+    <section id="view-roadmap" class="view-section">
+      <div class="section-header">
+        <span class="eyebrow">06 • Practical Industry Entry</span>
+        <h2 class="section-title">How to Enter the <span class="gold">Indian Film Industry</span></h2>
+        <p class="section-desc">Clear, honest, step-by-step roadmaps covering every major Indian cinema industry. Entry requirements and hiring practices vary across productions and regions.</p>
+      </div>
+      <div class="tabs" id="roadmapTabs"></div>
+      <div id="roadmapContent"></div>
+    </section>
+
+    <!-- 7. REALITY SHOWS & BIGG BOSS GUIDE -->
+    <section id="view-reality" class="view-section">
+      <div class="section-header">
+        <span class="eyebrow">07 • Television &amp; Unscripted Media</span>
+        <h2 class="section-title">Reality Show &amp; <span class="gold">Bigg Boss Career Guide</span></h2>
+        <p class="section-desc">Understand official application, eligibility, audition, selection and participation workflows across Indian television and digital reality shows.</p>
+      </div>
+
+      <div class="safety-banner">
+        <div style="font-size:1.35rem;line-height:1;">⚠️</div>
+        <div>
+          <strong>Official Applications Only</strong>
+          <p>Reality shows announce auditions strictly through official broadcasters, streaming platforms and verified handles. Never pay third-party brokers promising guaranteed Bigg Boss or TV show slots.</p>
+        </div>
+      </div>
+
+      <div class="detail-panel mb-2">
+        <span class="pill pill-gold">Special Spotlight Guide</span>
+        <h3 class="sub-heading" style="margin:0.55rem 0 0.75rem;">Bigg Boss Preparation Guide (8 Essential Steps)</h3>
+        <div class="grid-2" id="biggBossGrid"></div>
+      </div>
+
+      <h3 class="sub-heading">All Reality Show Categories</h3>
+      <div class="grid-2" id="realityGrid"></div>
+    </section>
+
+    <!-- 8. ANCHORING & HOSTING -->
+    <section id="view-anchoring" class="view-section">
+      <div class="section-header">
+        <span class="eyebrow">08 • Voice, Camera &amp; Stage Craft</span>
+        <h2 class="section-title">Become an <span class="gold">Anchor or Host</span></h2>
+        <p class="section-desc">Build a confident career across Telugu, Tamil, Hindi &amp; English television, live stages, radio, events and digital media — plus generate anchoring scripts &amp; interview questions.</p>
+      </div>
+
+      <h3 class="sub-heading">Anchoring &amp; Hosting Specializations</h3>
+      <div class="grid-3" id="anchoringTracksGrid"></div>
+
+      <h3 class="sub-heading">10-Point Skill Learning Roadmap</h3>
+      <div class="grid-2" id="anchoringSkillsGrid"></div>
+
+      <div class="detail-panel mt-3">
+        <span class="pill pill-gold">AI Anchoring &amp; Hosting Toolkit</span>
+        <h3 class="sub-heading" style="margin:0.5rem 0 0.85rem;">Generate Anchoring Scripts, Intros &amp; Interview Questions</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="anchorFormatSelect">Hosting Format</label>
+            <select class="form-select" id="anchorFormatSelect"></select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="anchorLangSelect">Language</label>
+            <select class="form-select" id="anchorLangSelect"></select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="anchorTopicInput">Event / Guest / Show Topic</label>
+          <input class="form-input" id="anchorTopicInput" type="text" placeholder="e.g., Audio launch for a young indie film crew, or interview with a debut singer" />
+        </div>
+        <button class="btn btn-gold" id="generateAnchorBtn" type="button">🎙️ Generate Script, Questions &amp; Drill</button>
+        <div class="output-box mt-2" id="anchorOutput">Select a hosting format and language to generate a custom opening script, 5 interview questions and a voice modulation drill.</div>
+        <div class="flex-wrap mt-1" id="anchorActions" style="display:none;">
+          <button class="btn btn-sm btn-ghost" id="copyAnchorBtn" type="button">Copy</button>
+          <button class="btn btn-sm btn-gold" id="saveAnchorBtn" type="button">Save to Workspace</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. FILM DEPARTMENTS -->
+    <section id="view-departments" class="view-section">
+      <div class="section-header">
+        <span class="eyebrow">09 • Craft Specialization</span>
+        <h2 class="section-title">17 Film Departments &amp; <span class="gold">Professional Careers</span></h2>
+        <p class="section-desc">Explore responsibilities, core skills, industry tools, learning resources, beginner projects and career roadmaps for every major cinema craft.</p>
+      </div>
+      <div class="flex-between mb-2">
+        <div class="tabs" id="deptFilterTabs" style="margin-bottom:0;"></div>
+        <input class="form-input" id="deptSearchInput" style="max-width:260px;" type="search" placeholder="Filter roles (e.g. DOP, VFX)..." />
+      </div>
+      <div class="grid-3" id="departmentsGrid"></div>
+      <div id="departmentDetailContainer"></div>
+    </section>
+
+    <!-- 10. AUDITION & PORTFOLIO BUILDER -->
+    <section id="view-portfolio" class="view-section">
+      <div class="section-header">
+        <span class="eyebrow">10 • Showcase Your Talent</span>
+        <h2 class="section-title">Audition &amp; <span class="gold">Portfolio Builder</span></h2>
+        <p class="section-desc">Organize a clean, casting-ready portfolio, generate a self-introduction slate template and save your profile securely in your account.</p>
+      </div>
+
+      <div class="studio-layout">
+        <form class="panel" id="portfolioForm">
+          <h3 class="card-title" style="margin-top:0;">Build / Update Your Portfolio Profile</h3>
+          <div class="form-group">
+            <label class="form-label" for="pfName">Full / Stage Name</label>
+            <input class="form-input" id="pfName" type="text" required placeholder="Your professional name" />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="pfProfession">Profession</label>
+              <select class="form-select" id="pfProfession"></select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="pfCity">City / Hub</label>
+              <input class="form-input" id="pfCity" type="text" placeholder="e.g., Hyderabad, Mumbai" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="pfLanguages">Languages</label>
+              <input class="form-input" id="pfLanguages" type="text" placeholder="e.g., Telugu, Hindi, English" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="pfIndustries">Target Industries</label>
+              <input class="form-input" id="pfIndustries" type="text" placeholder="e.g., Tollywood, OTT" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="pfSkills">Key Skills</label>
+            <input class="form-input" id="pfSkills" type="text" placeholder="e.g., On-camera drama, Voice modulation, Editing" />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="pfShowreel">Showreel / Sample Link (https://)</label>
+            <input class="form-input" id="pfShowreel" type="url" placeholder="https://youtube.com/... or https://vimeo.com/..." />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="pfSelfIntro">Self-Introduction Template / Script</label>
+            <textarea class="form-textarea" id="pfSelfIntro" rows="4" placeholder="Write your 30–60 second slate introduction..."></textarea>
+            <button class="btn btn-sm btn-ghost mt-1" id="generateIntroTemplateBtn" type="button">Auto-Draft Intro Template</button>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="pfExperience">Credits / Training / Projects</label>
+            <textarea class="form-textarea" id="pfExperience" rows="3" placeholder="Short films, theatre plays, workshops, hosting events..."></textarea>
+          </div>
+          <button class="btn btn-gold" style="width:100%;" type="submit">Save Portfolio Profile</button>
+          <p class="muted mt-1">Sign in to persist portfolios to your MySQL workspace account.</p>
+        </form>
+
+        <div>
+          <div class="card card-gold mb-2">
+            <span class="pill pill-gold">Portfolio Checklist by Role</span>
+            <h3 class="card-title" id="pfTemplateHeading">Recommended Assets</h3>
+            <div id="pfChecklistBox" class="mt-1"></div>
+          </div>
+          <div class="card">
+            <h3 class="card-title">Your Saved Portfolios</h3>
+            <div id="savedPortfoliosList" class="mt-1">
+              <div class="empty-state">Sign in and save your profile to see your audition &amp; portfolio cards here.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. FILMMAKING EDUCATION -->
+    <section id="view-education" class="view-section">
+      <div class="section-header">
+        <span class="eyebrow">11 • Film School Foundations</span>
+        <h2 class="section-title">Filmmaking <span class="gold">Education Academy</span></h2>
+        <p class="section-desc">17 beginner-friendly visual lessons covering story, screenplay, three-act structure, Indian &amp; Hollywood techniques, camera, lighting, editing, sound, production and distribution.</p>
+      </div>
+      <div class="card card-gold mb-2">
+        <div class="flex-between">
+          <div>
+            <strong>Your Academy Progress</strong>
+            <div class="muted" id="eduProgressLabel">0 of 17 lessons completed</div>
+          </div>
+          <span class="pill pill-gold" id="eduProgressPct">0%</span>
+        </div>
+        <div class="progress-track"><div class="progress-fill" id="eduProgressFill" style="width:0%;"></div></div>
+      </div>
+      <div class="tabs" id="eduModuleTabs"></div>
+      <div class="grid-3" id="lessonsGrid"></div>
+      <div id="lessonDetailContainer"></div>
+    </section>
+
+    <!-- 12. MY MOVIE WORKSPACE -->
+    <section id="view-workspace" class="view-section">
+      <div class="section-header">
+        <span class="eyebrow">12 • Your Personal Studio</span>
+        <h2 class="section-title">My Movie <span class="gold">Workspace</span></h2>
+        <p class="section-desc">Create and organize film projects, manage saved AI story concepts, screenplay drafts, titles, characters and dialogues, and export clean project bibles.</p>
+      </div>
+
+      <div id="workspaceGuestNotice" class="panel text-center" style="padding:3rem 1.5rem;">
+        <span class="eyebrow">★ Private Creator Vault</span>
+        <h3 class="sub-heading" style="justify-content:center;margin:1rem 0 0.5rem;">Sign In to Access Your Movie Workspace</h3>
+        <p class="section-desc" style="margin:0 auto 1.4rem;">Store unlimited movie projects, saved AI concepts, dialogues, portfolios and track your learning progress securely inside your account.</p>
+        <div class="flex-wrap" style="justify-content:center;">
+          <button class="btn btn-gold" id="wsSignInBtn" type="button">Sign In / Create Account</button>
+        </div>
+      </div>
+
+      <div id="workspaceDashboard" style="display:none;">
+        <div class="flex-between mb-2">
+          <div>
+            <h3 style="font-family:var(--font-display);color:var(--gold-bright);" id="wsWelcomeName">Welcome back</h3>
+            <p class="muted" id="wsStatsLine">0 projects • 0 saved creative assets</p>
+          </div>
+          <div class="flex-wrap">
+            <button class="btn btn-gold" id="openNewProjectBtn" type="button">+ New Movie Project</button>
+            <button class="btn btn-ghost" id="wsEditProfileBtn" type="button">Edit Profile</button>
+            <button class="btn btn-ghost" id="wsRefreshBtn" type="button">Refresh</button>
+            <button class="btn btn-outline" id="wsLogoutBtn" type="button">Sign Out</button>
+          </div>
+        </div>
+
+        <h3 class="sub-heading">Movie Projects</h3>
+        <div class="grid-3" id="wsProjectsGrid"></div>
+
+        <h3 class="sub-heading">Saved Creative Items (Concepts, Titles, Dialogues, Scripts)</h3>
+        <div class="tabs" id="wsItemFilterTabs">
+          <button class="tab-btn active" data-item-type="all">All</button>
+          <button class="tab-btn" data-item-type="story_idea">Stories</button>
+          <button class="tab-btn" data-item-type="movie_title">Titles</button>
+          <button class="tab-btn" data-item-type="screenplay">Screenplays</button>
+          <button class="tab-btn" data-item-type="dialogue">Dialogues</button>
+          <button class="tab-btn" data-item-type="character">Characters</button>
+          <button class="tab-btn" data-item-type="flavour_blend">Blends</button>
+          <button class="tab-btn" data-item-type="anchor_script">Anchor Scripts</button>
+        </div>
+        <div class="grid-2" id="wsItemsGrid"></div>
+      </div>
+    </section>
+
+    <!-- 13. AI ENTERTAINMENT CAREER ASSISTANT -->
+    <section id="view-assistant" class="view-section">
+      <div class="section-header">
+        <span class="eyebrow">13 • Personal Career Mentor</span>
+        <h2 class="section-title">AI Entertainment <span class="gold">Career Assistant</span></h2>
+        <p class="section-desc">Ask beginner-friendly questions about Indian &amp; Hollywood filmmaking, directing, acting, screenwriting, cinematography, reality shows, anchoring, auditions and safety.</p>
+      </div>
+      <div class="flex-wrap mb-2">
+        <button class="btn btn-sm btn-outline quick-ask-btn" data-q="How do I start as an Assistant Director in Telugu or Tamil cinema?">AD Entry Roadmap</button>
+        <button class="btn btn-sm btn-outline quick-ask-btn" data-q="How do I prepare for Bigg Boss and reality show auditions safely?">Bigg Boss Prep</button>
+        <button class="btn btn-sm btn-outline quick-ask-btn" data-q="How do I become a TV anchor or YouTube host?">Anchoring Path</button>
+        <button class="btn btn-sm btn-outline quick-ask-btn" data-q="How can I blend Indian emotions with Hollywood sci-fi world-building?">Indo-Hollywood Blend</button>
+        <button class="btn btn-sm btn-outline quick-ask-btn" data-q="How do I spot fake casting agencies and stay safe?">Scam Safety</button>
+      </div>
+      <div class="chat-shell">
+        <div class="chat-messages" id="assistantMessages"></div>
+        <form class="chat-composer" id="assistantForm">
+          <input class="form-input" id="assistantInput" type="text" placeholder="Ask about directing, acting auditions, DOP skills, Telugu/Hindi entry, Bigg Boss..." autocomplete="off" />
+          <button class="btn btn-gold" type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- 16. AUTHENTICITY & USER SAFETY -->
+    <section id="view-safety" class="view-section">
+      <div class="section-header">
+        <span class="eyebrow">16 • Trust &amp; Official Resources</span>
+        <h2 class="section-title">Authenticity &amp; <span class="gold">Artist Safety</span></h2>
+        <p class="section-desc">Your dream deserves honest guidance, protected creativity and real official pathways — never false promises.</p>
+      </div>
+      <div class="grid-2" id="safetyCardsGrid"></div>
+      <h3 class="sub-heading">Verified National Film Institutions &amp; Industry Bodies</h3>
+      <div class="grid-3" id="officialLinksGrid"></div>
+      <div class="card card-gold mt-3">
+        <h3 class="card-title">Important Platform Disclaimer</h3>
+        <p class="card-text">
+          Star Director is an educational and creative development platform. All generated stories, titles, scripts, dialogues and concepts are original AI-assisted drafts designed to spark your own creativity. General career roadmaps are distinct from active job listings — Star Director does not invent casting calls, represent agencies or guarantee selection in any film, television channel or reality show.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <span class="brand-name" style="font-size:1.35rem;">STAR DIRECTOR</span>
+        <p class="footer-quote">"From Indian Cinema to Global Dreams — Your Journey Starts with Star Director."</p>
+        <p class="muted">Your Vision. Your Story. Your Cinema.</p>
+        <p class="muted mt-1" id="runtimeStatusBadge"><span class="status-dot"></span>Loading platform status...</p>
+      </div>
+      <div class="footer-col">
+        <h4>Cinema Studios</h4>
+        <ul class="footer-links">
+          <li><button data-nav="industries">Explore Cinema Industries</button></li>
+          <li><button data-nav="creative-modes">North &amp; South Creative Studio</button></li>
+          <li><button data-nav="hollywood">Hollywood Inspiration Studio</button></li>
+          <li><button data-nav="studio">AI Creative Studio</button></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Careers &amp; Learning</h4>
+        <ul class="footer-links">
+          <li><button data-nav="roadmap">Industry Entry Roadmaps</button></li>
+          <li><button data-nav="departments">17 Film Departments</button></li>
+          <li><button data-nav="reality">Reality Shows &amp; Bigg Boss</button></li>
+          <li><button data-nav="anchoring">Anchoring &amp; Hosting</button></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Platform</h4>
+        <ul class="footer-links">
+          <li><button data-nav="portfolio">Audition &amp; Portfolio Builder</button></li>
+          <li><button data-nav="education">Filmmaking Education</button></li>
+          <li><button data-nav="workspace">My Movie Workspace</button></li>
+          <li><button data-nav="safety">Authenticity &amp; Safety</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Star Director. Original educational &amp; creative platform for filmmakers worldwide.</span>
+      <span>Built with HTML5, CSS3, JavaScript, Node.js, Express.js &amp; MySQL.</span>
+    </div>
+  </footer>
+
+  <!-- Floating AI Career Assistant Launcher -->
+  <button class="fab-assistant" id="fabAssistantBtn" type="button" aria-label="Open AI Career Assistant">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+    <span>Career Assistant</span>
+  </button>
+
+  <!-- ======================== MODALS ======================== -->
+  <!-- Auth Modal -->
+  <div class="modal-backdrop" id="authModal" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="authModalTitle">Sign In to Star Director</h3>
+        <button class="close-x" data-close-modal="authModal" type="button">&times;</button>
+      </div>
+      <div class="tabs mb-2">
+        <button class="tab-btn active" id="tabLoginMode" type="button">Sign In</button>
+        <button class="tab-btn" id="tabRegisterMode" type="button">Create Account</button>
+      </div>
+      <form id="authForm">
+        <div id="registerFields" style="display:none;">
+          <div class="form-group">
+            <label class="form-label" for="authName">Full Name</label>
+            <input class="form-input" id="authName" type="text" placeholder="Your name" />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="authIndustry">Preferred Industry</label>
+              <select class="form-select" id="authIndustry"></select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="authRole">Primary Goal</label>
+              <select class="form-select" id="authRole">
+                <option>Film Director</option>
+                <option>Actor</option>
+                <option>Screenplay / Story Writer</option>
+                <option>Cinematographer / DOP</option>
+                <option>Assistant Director</option>
+                <option>Music Director</option>
+                <option>Editor</option>
+                <option>Anchor / TV Host</option>
+                <option>Reality Show Aspirant</option>
+                <option>Producer / Creator</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="authEmail">Email Address</label>
+          <input class="form-input" id="authEmail" type="email" required placeholder="you@example.com" />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="authPassword">Password</label>
+          <input class="form-input" id="authPassword" type="password" required minlength="6" placeholder="At least 6 characters" />
+        </div>
+        <button class="btn btn-gold" style="width:100%;" id="authSubmitBtn" type="submit">Sign In</button>
+        <p class="muted mt-1" id="authErrorMsg" style="color:#ff9c8c;display:none;"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Search Modal -->
+  <div class="modal-backdrop" id="searchModal" aria-hidden="true">
+    <div class="modal-card modal-wide">
+      <div class="modal-head">
+        <h3>Search Star Director</h3>
+        <button class="close-x" data-close-modal="searchModal" type="button">&times;</button>
+      </div>
+      <input class="form-input mb-2" id="globalSearchInput" type="search" placeholder="Search Telugu, Hollywood, DOP, Bigg Boss, Anchor, Three-Act..." />
+      <div id="globalSearchResults">
+        <p class="muted">Type any keyword to search across cinema industries, 17 departments, filmmaking lessons, reality shows and anchoring paths.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- New / Edit Project Modal -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="projectModalTitle">Create Movie Project</h3>
+        <button class="close-x" data-close-modal="projectModal" type="button">&times;</button>
+      </div>
+      <form id="projectForm">
+        <input type="hidden" id="projId" />
+        <div class="form-group">
+          <label class="form-label" for="projTitle">Project Title</label>
+          <input class="form-input" id="projTitle" type="text" required placeholder="Working title" />
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="projIndustry">Cinema Industry</label>
+            <select class="form-select" id="projIndustry"></select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="projLanguage">Language</label>
+            <select class="form-select" id="projLanguage"></select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="projGenre">Genre / Flavour</label>
+            <select class="form-select" id="projGenre"></select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="projStatus">Stage</label>
+            <select class="form-select" id="projStatus">
+              <option>Concept</option>
+              <option>Scripting</option>
+              <option>Pre-Production</option>
+              <option>Production</option>
+              <option>Post-Production</option>
+              <option>Completed</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="projScale">Scale</label>
+          <select class="form-select" id="projScale"></select>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="projLogline">Logline</label>
+          <textarea class="form-textarea" id="projLogline" rows="2" placeholder="One or two gripping sentences summarizing your story..."></textarea>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="projNotes">Director Notes / Synopsis</label>
+          <textarea class="form-textarea" id="projNotes" rows="3" placeholder="Themes, visual mood, characters, shooting notes..."></textarea>
+        </div>
+        <button class="btn btn-gold" style="width:100%;" type="submit">Save Project</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Save Creative Item Modal -->
+  <div class="modal-backdrop" id="saveItemModal" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3>Save to My Movie Workspace</h3>
+        <button class="close-x" data-close-modal="saveItemModal" type="button">&times;</button>
+      </div>
+      <form id="saveItemForm">
+        <div class="form-group">
+          <label class="form-label" for="saveItemTitle">Title</label>
+          <input class="form-input" id="saveItemTitle" type="text" required placeholder="Give this draft a clear title" />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="saveItemProject">Link to Project (Optional)</label>
+          <select class="form-select" id="saveItemProject">
+            <option value="">General Creative Vault</option>
+          </select>
+        </div>
+        <button class="btn btn-gold" style="width:100%;" type="submit">Save Creative Draft</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Edit / View Saved Creative Item Modal -->
+  <div class="modal-backdrop" id="editItemModal" aria-hidden="true">
+    <div class="modal-card modal-wide">
+      <div class="modal-head">
+        <h3>View &amp; Edit Saved Draft</h3>
+        <button class="close-x" data-close-modal="editItemModal" type="button">&times;</button>
+      </div>
+      <form id="editItemForm">
+        <input type="hidden" id="editItemId" />
+        <div class="form-group">
+          <label class="form-label" for="editItemTitle">Draft Title</label>
+          <input class="form-input" id="editItemTitle" type="text" required />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="editItemProject">Linked Project</label>
+          <select class="form-select" id="editItemProject"></select>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="editItemContent">Draft Content</label>
+          <textarea class="output-editor" id="editItemContent" rows="12" required></textarea>
+        </div>
+        <div class="flex-wrap">
+          <button class="btn btn-gold" type="submit">Save Changes</button>
+          <button class="btn btn-ghost" id="editItemCopyBtn" type="button">Copy Draft</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Edit Profile Modal -->
+  <div class="modal-backdrop" id="profileModal" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3>Edit Creator Profile</h3>
+        <button class="close-x" data-close-modal="profileModal" type="button">&times;</button>
+      </div>
+      <form id="profileForm">
+        <div class="form-group">
+          <label class="form-label" for="profName">Full Name</label>
+          <input class="form-input" id="profName" type="text" required minlength="2" />
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="profIndustry">Preferred Industry</label>
+            <select class="form-select" id="profIndustry"></select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="profLanguage">Preferred Language</label>
+            <select class="form-select" id="profLanguage"></select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="profRole">Primary Role</label>
+          <input class="form-input" id="profRole" type="text" />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="profBio">Short Bio</label>
+          <textarea class="form-textarea" id="profBio" rows="3" placeholder="Tell collaborators about your storytelling interests..."></textarea>
+        </div>
+        <button class="btn btn-gold" style="width:100%;" type="submit">Update Profile</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <!-- ======================== SCRIPTS ======================== -->
+  <script src="/js/api.js"></script>
+  <script src="/js/markdown.js"></script>
+  <script src="/js/guides.js"></script>
+  <script src="/js/studio.js"></script>
+  <script src="/js/workspace.js"></script>
+  <script src="/js/assistant.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>

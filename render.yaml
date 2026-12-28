@@ -1,0 +1,22 @@
+# Render Blueprint — Deploy Star Director in 1 click
+services:
+  - type: web
+    name: star-director
+    runtime: node
+    plan: free
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: AI_PROVIDER
+        value: builtin
+      - key: AI_API_KEY
+        sync: false
+      - key: MYSQL_URL
+        sync: false
+      - key: DB_SSL
+        value: "true"
